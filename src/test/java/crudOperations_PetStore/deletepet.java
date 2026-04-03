@@ -1,0 +1,14 @@
+package crudOperations_PetStore;
+
+import io.restassured.RestAssured;
+
+public class deletepet {
+public static void main(String[] args) {
+	RestAssured.given()
+	.when()
+		.delete("https://petstore.swagger.io/v2/pet/1")
+	.then()
+		
+		.log().all();
+}
+}
